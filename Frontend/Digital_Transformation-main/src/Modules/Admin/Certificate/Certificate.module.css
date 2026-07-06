@@ -1,0 +1,193 @@
+.tableContainer {
+  background: #fff;
+  border-radius: 15px;
+  padding: 20px 20px 28px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  overflow-x: auto;
+}
+
+.headerRow {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 10px 0 18px;
+  direction: ltr;
+}
+
+.downloadAllBtn {
+  padding: 8px 18px;
+  background: #856404;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.2s;
+  flex-shrink: 0;
+}
+
+.downloadAllBtn:hover {
+  background: #6b5203;
+}
+
+.pageTitle {
+  font-size: 26px;
+  margin: 0;
+  font-weight: 800;
+  color: #0a2a4d;
+  text-align: center;
+  flex: 1;
+}
+
+.content {
+  flex: 1;
+  padding: 20px;
+  margin-top: 80px;
+  min-height: 81vh;
+  transition: margin-right 0.4s ease;
+}
+
+.actionsCell {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.downloadBtn {
+  padding: 6px 14px;
+  background: #856404;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.2s;
+}
+
+.downloadBtn:hover {
+  background: #6b5203;
+}
+
+@media (min-width: 767px) {
+  html[dir="rtl"] .tableContainer {
+    margin-right: 70px;
+  }
+  html[dir="ltr"] .tableContainer {
+    margin-left: 70px;
+  }
+}
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  z-index: 2000;
+}
+
+.modalDialog {
+  width: min(420px, 96vw);
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.22);
+  position: relative;
+  overflow: hidden;
+  border-top: 4px solid #b38e19;
+}
+
+.modalHead {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 52px 12px;
+  position: relative;
+}
+
+.modalTitle {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 800;
+  color: #0a2a4d;
+  letter-spacing: 0.2px;
+}
+
+.modalClose {
+  position: absolute;
+  left: 12px;
+  top: 12px;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  background: #fff;
+  color: #374151;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  transition: 0.2s;
+}
+
+.modalClose:hover {
+  background: #f8fafc;
+}
+
+.modalBody {
+  padding: 4px 24px 8px;
+  text-align: center;
+}
+
+.modalDesc {
+  font-size: 14px;
+  color: #6b7280;
+  margin: 0;
+}
+
+.modalFooter {
+  padding: 16px 24px 24px;
+  display: flex;
+  gap: 12px;
+}
+
+.formatBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 24px;
+  background: #0a2a4d;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+  font-family: "Cairo", system-ui, sans-serif;
+  flex: 1;
+  justify-content: center;
+}
+
+.formatBtn:hover {
+  background: #0d3566;
+}
+
+.formatBtnWord {
+  background: #0a2a4d;
+}
+
+.formatBtnWord:hover {
+  background: #0d3566;
+}
+
+.downloadBtn:disabled{
+  background: #a0a0a0;
+  color: #f0f0f0;
+  cursor: not-allowed;
+  opacity: 0.7;
+}

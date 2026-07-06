@@ -1,0 +1,25 @@
+{
+  "title": "System Data Initialization",
+  "fields": {
+    "firstSignerName": "Name of the first signatory on the certificate",
+    "secondSignerName": "Name of the second signatory on the certificate",
+    "firstSignerJob": "Occupation of the first signatory",
+    "secondSignerJob": "Occupation of the second signatory",
+    "allowedExamAttempts": "Number of allowed exam attempts",
+    "serviceStatus":"Status of statetment request",
+    "successDegree":"Minimum degree for success in the exam",
+    "Activated":"Can Make A Request",
+    "De-Activated":"Cannot Make A Request",
+    "limitToAttachUserToEvent":"Maximum number of users to attach to the event"
+  },
+  "buttons": {
+    "update": "Update"
+  },
+  "errors": {
+    "required": "This field is required",
+    "arabic_only": "Please enter Arabic letters only",
+    "invalidNumber": "Please enter a valid positive number"
+  },
+  "sucess":"System data has been updated succuessfully",
+  "error":"Error in updating system data"
+}

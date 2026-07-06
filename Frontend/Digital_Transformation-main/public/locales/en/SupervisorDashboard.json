@@ -1,0 +1,13 @@
+{
+  "pageTitle": "Supervisor Dashboard ",
+  "resultsStats": "Results Statistics",
+  "totalExams": "Total Exams",
+  "activeExams": "Active Exams",
+  "closedExams": "Closed Exams",
+  "completionRate": "Completion Rate",
+  "noStudentsRegistered": "No students registered yet",
+  "examStatusDistribution": "Exam Status Distribution",
+  "noExamsAvailable": "No exams available",
+  "active": "Active",
+  "closed": "Closed"
+}

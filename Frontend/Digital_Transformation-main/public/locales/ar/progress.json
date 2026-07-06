@@ -1,0 +1,11 @@
+{
+    "progressBar": {
+      "registered": "تم التسجيل",
+      "paid": "تم الدفع",
+      "reservedTraining": "تم حجز التدريب",
+      "examined": "تم الامتحان",
+      "completed": "تم الانتهاء من الدورة",
+      "reservedExam":"تم حجز الامتحان",
+      "fininshTraining":"تم الانتهاء من التدريب"
+    }
+  }

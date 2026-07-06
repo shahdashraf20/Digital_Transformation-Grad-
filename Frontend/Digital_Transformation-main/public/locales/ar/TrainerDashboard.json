@@ -1,0 +1,14 @@
+{
+  "pageTitle": "لوحة تحكم المدرب",
+  "defaultTrainerName": "المدرب",
+  "totalTrainings": "إجمالي الدورات",
+  "activeTrainings": "الدورات النشطة",
+  "totalRegistered": "إجمالي المتدربين",
+  "upcomingTrainings": "الدورات القادمة",
+  "trainingsSummary": "ملخص الدورات",
+  "trainingCountLabel": "دورة",
+  "openForRegistration": "مفتوحة للتسجيل",
+  "inPreparation": "قيد الإعداد",
+  "completionByTraining": "نسبة إكمال المتدربين لكل دورة",
+  "trainingFallback": "دورة {{index}}"
+}

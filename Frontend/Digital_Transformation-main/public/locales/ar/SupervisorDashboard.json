@@ -1,0 +1,13 @@
+{
+  "pageTitle": "لوحة تحكم المشرف ",
+  "resultsStats": "إحصائيات النتائج",
+  "totalExams": "إجمالي الامتحانات",
+  "activeExams": "الامتحانات النشطة",
+  "closedExams": "الامتحانات المغلقة",
+  "completionRate": "نسبة الإغلاق",
+  "noStudentsRegistered": "لا يوجد طلاب مسجلين حتى الآن",
+  "examStatusDistribution": "توزيع حالة الامتحانات",
+  "noExamsAvailable": "لا توجد امتحانات حالياً",
+  "active": "نشط",
+  "closed": "مغلق"
+}

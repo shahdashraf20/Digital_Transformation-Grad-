@@ -1,0 +1,41 @@
+{
+    "pageTitle": "سجل المتدربين",
+    "pageTitle2":"سجل المسجلين",
+    "table": {
+      "fullName": "الاسم الكامل",
+      "nationalId": "الرقم القومي",
+      "university": "الجامعة",
+      "college": "الكلية",
+      "department": "القسم",
+      "status": "الحالة",
+      "createdAt": "تاريخ التسجيل",
+      "product":"نوع الدورة المسجلة",
+      "mobile":"رقم الموبايل"
+    },
+    "approved":"قيد انتظار عملية الدفع",
+    "pending":"قيد انتظار مراجعة البينات",
+    "paid":"تم الدفع بنجاح",
+    "succeeded":"انتهى من اداء الدورة",
+    "reserved training":"تم حجز التدريب",
+    "reserved exam":"تم حجز الامتحان",
+    "finish training":"تم الانتهاء من التدريب",
+    "startDate":"تاريخ البداية",
+    "endDate":"تاريخ النهاية",
+    "select":"اختر",
+    "limit":"عدد العناصر",
+    "chooseFormat": "اختر صيغة التحميل",
+    "chooseFormatDesc": "اختر الصيغة التي تريد تحميل التقرير بها.",
+    "Sucess_Download":"تم تحميل التقرير بنجاح",
+    "Error_Download":"حدث خطأ أثناء تحميل التقرير، يرجى المحاولة مرة أخرى لاحقًا",
+      "common": {
+        "close": "إغلاق",
+        "selectAll": "تحديد الكل",
+        "cancel": "إلغاء",
+        "export": "تصدير"
+      },
+      "reports": {
+        "selectColumns": "تحديد الأعمدة",
+        "selectColumnsDescription": "اختر الأعمدة التي تريد تضمينها في الملف المُصدَّر."
+      }
+  }
+  

@@ -1,0 +1,541 @@
+.pageUserDetails {
+  font-family: "Cairo", sans-serif;
+  background-color: #f8fafc;
+  padding: 20px;
+  color: #0a2a4d;
+}
+
+.mainContent {
+  background-color: #fff;
+  margin-top: 70px;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.contentHeader {
+  text-align: center;
+  border-bottom: 2px solid #e5e7eb;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+.contentHeader h1 {
+  font-size: 24px;
+  font-family: "Cairo", sans-serif;
+  font-weight: 700;
+  color: #0a2a4d;
+}
+
+.userDetailsContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Section Navigation */
+.sectionNavigation {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  font-family: "Cairo", sans-serif;
+  margin-bottom: 15px;
+  flex-wrap: wrap;
+}
+
+.navBtn {
+  background-color: #f3f4f6;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-family: "Cairo", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: #0a2a4d;
+  cursor: pointer;
+  transition: 0.3s;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.navBtn:hover {
+  background-color: #e5e7eb;
+}
+
+.navBtn i {
+  color: #b38e19;
+}
+
+.active {
+  background-color: #b38e19;
+  color: #fff;
+}
+
+.active i {
+  color: #fff;
+}
+
+/* Section Content */
+.sectionContent {
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Info Card */
+.userInfoCard {
+  background-color: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.sectionHeader {
+  margin-bottom: 20px;
+}
+
+.sectionHeader h2 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #0a2a4d;
+}
+
+.sectionHeader p {
+  font-size: 14px;
+  color: #6b7280;
+  margin-top: 4px;
+}
+
+.userDataGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px 20px;
+}
+
+.dataItem {
+  display: flex;
+  flex-direction: column;
+}
+
+.dataLabel {
+  font-weight: 600;
+  color: #0a2a4d;
+  margin-bottom: 6px;
+  font-size: 15px;
+}
+
+.dataValue {
+  background-color: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 10px 12px;
+  color: #111827;
+  font-size: 15px;
+}
+
+.editInput {
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-family: "Cairo", sans-serif;
+  font-size: 15px;
+  color: #111827;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.editInput:focus {
+  border-color: #8f7316;
+}
+
+/* Action Buttons */
+.actionButtons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 25px;
+  flex-wrap: wrap;
+}
+
+.btnPrimary,
+.btnSecondary,
+.btnDanger,
+.btnCancel {
+  border: none;
+  border-radius: 8px;
+  padding: 10px 18px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: "Cairo", sans-serif;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: 0.3s;
+}
+
+.btnPrimary {
+  background-color: #b38e19;
+  color: #fff;
+}
+
+.btnPrimary:hover {
+  background-color: #8f7316;
+}
+
+.btnSecondary {
+  background-color: #e5e7eb;
+  color: #0a2a4d;
+}
+
+.btnSecondary:hover {
+  background-color: #d1d5db;
+}
+
+.btnDanger {
+  background-color: #ef4444;
+  color: #fff;
+}
+
+.btnDanger:hover {
+  background-color: #dc2626;
+}
+
+.btnDanger:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@media (max-width: 768px) {
+  .mainContent {
+    padding: 15px;
+  }
+
+  .contentHeader h1 {
+    font-size: 20px;
+  }
+
+  .userDataGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .actionButtons {
+    justify-content: center;
+  }
+}
+@media (min-width: 767px) {
+  html[dir="rtl"] .pageUserDetails {
+    margin-right: 70px;
+  }
+  html[dir="ltr"] .pageUserDetails {
+    margin-left: 70px;
+  }
+}
+.inlineFlex {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.inlineInput {
+  flex: 1;
+}
+.btnCancel {
+  background-color: #e5e7eb;
+  color: #0a2a4d;
+  font-size: 17px;
+  gap: 5px;
+}
+.error {
+  color: red;
+  font-size: 14px;
+}
+.btnPrimary:disabled {
+  background: #a0a0a0;
+  color: #f0f0f0;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+@keyframes spin {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+.load {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+
+.reservationCard {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px 20px;
+  background-color: #fff;
+  border: 1px solid #fff;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.paymentOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.58);
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.paymentPopup {
+  width: 100%;
+  max-width: 460px;
+  background: #fff;
+  border-radius: 20px;
+  padding: 30px 26px;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.16);
+}
+
+.paymentPopupRtl {
+  direction: rtl;
+  text-align: right;
+}
+
+.paymentPopupLtr {
+  direction: ltr;
+  text-align: left;
+}
+
+.paymentHeader {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.paymentTitle {
+  margin: 0 0 4px;
+  color: #0a2a4d;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.paymentSubtitle {
+  margin: 0;
+  color: #4b5563;
+  font-size: 15px;
+}
+
+.paymentOptions {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.paymentOption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 0;
+  color: #111827;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.paymentOptionLeft {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.paymentOption input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #b38e19;
+  cursor: pointer;
+}
+
+.btnViewReceipt {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 0;
+  background: none;
+  border: none;
+  color: #b38e19;
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+  white-space: nowrap;
+  font-family: "Cairo", sans-serif;
+  text-decoration: underline;
+  transition: color 0.2s;
+  margin-top: 8px;
+}
+
+.btnViewReceipt:hover {
+  color: #8f7316;
+}
+
+.btnViewReceiptDisabled {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 0;
+  background: none;
+  border: none;
+  color: #9ca3af;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: not-allowed;
+  white-space: nowrap;
+  font-family: "Cairo", sans-serif;
+  margin-top: 8px;
+}
+
+.receiptOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 3000;
+  padding: 16px;
+}
+
+.receiptViewer {
+  position: relative;
+  background: #fff;
+  border-radius: 16px;
+  padding: 16px;
+  max-width: min(600px, 95vw);
+  max-height: 90vh;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+  overflow: hidden;
+}
+
+.receiptClose {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  background: #fff;
+  color: #374151;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  transition: 0.2s;
+  z-index: 1;
+}
+
+.receiptClose:hover {
+  background: #f8fafc;
+}
+
+.receiptImage {
+  display: block;
+  max-width: 100%;
+  max-height: calc(90vh - 60px);
+  border-radius: 8px;
+  object-fit: contain;
+}
+
+.paymentActions {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: stretch;
+  justify-content: stretch;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.paymentActions .btnPrimary,
+.paymentActions .btnCancel {
+  flex: 1 1 0;
+  min-width: 0;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.paymentActions .btnPrimary {
+  background-color: #b38e19;
+  color: #fff;
+}
+
+.paymentActions .btnPrimary:hover:not(:disabled) {
+  background-color: #8f7316;
+}
+
+.paymentActions .btnPrimary:disabled {
+  background-color: #b38e19;
+  color: #fff;
+  opacity: 0.55;
+}
+
+@media (max-width: 520px) {
+  .paymentPopup {
+    margin: 0 14px;
+    padding: 18px;
+  }
+
+  .paymentTitle {
+    font-size: 22px;
+  }
+
+  .paymentOption {
+    font-size: 17px;
+  }
+}
+.skeleton {
+  position: relative;
+  overflow: hidden;
+  background-color: #e5e7eb;
+  border-radius: 8px;
+}
+
+.skeleton::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform: translateX(-100%);
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.5),
+    transparent
+  );
+  animation: shimmer 1.4s infinite;
+}
+
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
+.radioInput{
+  width: 18px;
+}
+.eventOptionLeft{
+  font-size: large;
+  font-weight: 600;
+  color: #0a2a4d;
+}

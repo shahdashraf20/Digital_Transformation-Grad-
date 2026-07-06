@@ -1,0 +1,14 @@
+{
+  "pageTitle": "Trainer Dashboard",
+  "defaultTrainerName": "Trainer",
+  "totalTrainings": "Total Trainings",
+  "activeTrainings": "Active Trainings",
+  "totalRegistered": "Total Trainees",
+  "upcomingTrainings": "Upcoming Trainings",
+  "trainingsSummary": "Trainings Summary",
+  "trainingCountLabel": "Trainings",
+  "openForRegistration": "Open for registration",
+  "inPreparation": "In preparation",
+  "completionByTraining": "Trainee completion rate by training",
+  "trainingFallback": "Training {{index}}"
+}

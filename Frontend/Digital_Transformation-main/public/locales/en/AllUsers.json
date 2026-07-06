@@ -1,0 +1,41 @@
+{
+    "pageTitle": "Trainees Record",
+    "pageTitle2":"Registered Users Record",
+    "table": {
+      "fullName": "Full Name",
+      "nationalId": "National ID",
+      "university": "University",
+      "college": "College",
+      "department": "Department",
+      "status": "Status",
+      "createdAt": "Registration Date",
+      "mobile":"Mobile Number",
+      "product":"Registered Course Type"
+    },
+    "pending":"Waiting for data review",
+    "approved":"Waiting for payment process",
+    "reserved training":"Reserved Training",
+    "paid":"Payment Success",
+    "reserved exam":"Reserved Exam",
+    "finish training":"Finish Training",
+    "succeeded":"Finished The Course",
+    "startDate":"Start Date",
+    "endDate":"End Date",
+    "select":"Select",
+    "limit":"Limit",
+    "chooseFormat": "Choose Download Format",
+    "chooseFormatDesc": "Select the format you want to download the report in.",
+    "Sucess_Download":"Report downloaded successfully",
+    "Error_Download":"Error downloading the report, please try again later",
+    "common": {
+      "close": "Close",
+      "selectAll": "Select All",
+      "cancel": "Cancel",
+      "export": "Export"
+    },
+    "reports": {
+      "selectColumns": "Select Columns",
+      "selectColumnsDescription": "Choose the columns you want to include in the exported file."
+    }
+  }
+  

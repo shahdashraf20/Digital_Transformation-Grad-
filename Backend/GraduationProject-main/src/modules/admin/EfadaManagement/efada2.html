@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>خطاب إفادة الدراسات العليا</title>
+    <style>
+      @page {
+        size: A4 portrait;
+        margin: 2.2cm 2.2cm 2.2cm 2.5cm;
+      }
+      body {
+        font-size: 14pt;
+        line-height: 1.5;
+        color: #000;
+        margin: 2px;
+        padding: 0;
+        direction: rtl;
+        text-align: right;
+        background: #fff;
+        font-family: "Amiri", Arial, Tahoma, serif;
+      }
+      .container {
+        width: 100%;
+        max-width: 100%;
+        min-height: 15cm;
+        margin: 2px auto;
+        padding: 0;
+        box-sizing: border-box;
+        background: white;
+      }
+      .header {
+        position: relative;
+        height: 2.5cm;
+        margin-bottom: 0.5cm;
+      }
+      .image1 {
+        position: absolute;
+        top: 0.3cm;
+        right: 0;
+        width: 100px;
+        height: auto;
+      }
+      .project-info {
+        position: absolute;
+        top: 0.6cm;
+        right: 2.5cm;
+        left: 1cm;
+        text-align: center;
+        font-size: 18pt;
+        font-weight: bold;
+        line-height: 1.3;
+      }
+      hr.separator {
+        border: none;
+        border-top: 1.5px solid #000;
+        margin: 0.1cm 0 0.1cm 0;
+      }
+      .main-content {
+        text-align: right;
+      }
+      .addressee {
+        font-size: 15pt;
+        font-weight: bold;
+        line-height: 1.1;
+        white-space: pre-line;
+      }
+
+      .content-block {
+        text-align: justify;
+        margin-right: 10px;
+        margin-bottom: 0.5cm;
+        unicode-bidi: embed; /* helps with proper Arabic shaping */
+      }
+      .closing {
+        font-weight: bold;
+        margin-top: 0.2cm;
+      }
+      .signatures {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+        font-size: 14pt;
+        margin-top: 1cm;
+      }
+      .sig-block {
+        width: 32%;
+        text-align: center;
+      }
+      .sig-title {
+        font-weight: bold;
+        margin-bottom: 0.6cm;
+      }
+      .date {
+        font-size: 14pt;
+        
+      }
+      .addressee2{
+        text-align: center;
+        font-weight: bold;
+      }
+      .qr-block {
+        width: 100%;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-end;
+      }
+      .qr-frame {
+        display: inline-block;
+        background: #fff;
+        border: 1.2px solid #000;
+        border-radius: 4px;
+        box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+        line-height: 0;
+      }
+      .qr-image {
+        display: block;
+        width: 120px;
+        height: 120px;
+      }
+      .qr-caption {
+        margin-top: 0.18cm;
+        font-size: 10pt;
+        font-weight: bold;
+        color: #1a1a1a;
+        line-height: 1.3;
+      }
+      .qr-caption small {
+        display: block;
+        font-size: 8pt;
+        font-weight: normal;
+        color: #555;
+        margin-top: 2px;
+        letter-spacing: 0.3px;
+      }
+      @media print {
+        .qr-frame {
+          box-shadow: none;
+          -webkit-print-color-adjust: exact;
+          print-color-adjust: exact;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <img src="{{Picture1.png}}" alt="" class="image1" />
+        <div class="project-info">
+          مشروع التدريب على تكنولوجيا المعلومات – جامعة العاصمة (حلوان
+          سابقاً)<br />
+          دورات شهادة أساسيات التحول الرقمي (FDTC)
+        </div>
+      </div>
+      <hr class="separator" />
+      <div class="main-content">
+        <div class="addressee">السيد الأستاذ الدكتور/</div>
+        <div class="addressee2">
+          وكيل كلية {{collegename}} لشئون الدراسات العليا والبحوث
+        </div>
+
+        <div class="content-block">تحية طيبة وبعد ،،،</div>
+        <div class="content-block">
+          نهدي لسيادتكم وافر التحية والتقدير والاحترام.
+        </div>
+
+        <div class="content-block">
+          في إطار العمل على تنفيذ قرارات الجامعة والمجلس الأعلى للجامعات نحو
+          تفعيل دورات شهادة أساسيات التحول الرقمي والتي تعد شرطاً لمنح شهادات
+          الدراسات العليا.
+        </div>
+
+        <div class="content-block">
+          نتشرف بأن نفيد سيادتكم علماً بأن / {{name}} رقم قومي/جواز سفر:
+          {{nationalId}} قد تم الإنتهاء والاجتياز بنجاح لاختبارات دورة شهادة
+          أساسيات التحول الرقمي المطلوبة لمنح شهادات الدراسات العليا.
+        </div>
+
+        <div class="content-block">
+          وقد تم التحقق ومراجعة حالة اجتياز الاختبارات على نظام المجلس الأعلى
+          للجامعات من خلال السيد الدكتور/ مدير مشروع التدريب على تكنولوجيا
+          المعلومات – جامعة العاصمة (حلوان سابقاً).
+        </div>
+
+        <div class="content-block">
+          وهذا للعلم والإحاطة ولحين صدور الشهادة الأصلية من المجلس الأعلى
+          للجامعات ودون أدنى مسئولية على مشروع التدريب على تكنولوجيا المعلومات –
+          جامعة العاصمة (حلوان سابقاً).
+        </div>
+
+        <div class="closing">
+          وتفضلوا سيادتكم بقبول فائق الإحترام والتقدير،،،
+        </div>
+
+        <div class="signatures">
+          <div class="sig-block">
+            <div class="sig-title">{{titlePersonInefada1}}</div>
+            {{nameOfPersonInefada1}}
+          </div>
+
+
+          
+          <div class="sig-block">
+            <div class="sig-title">{{titlePersonInefada2}}</div>
+            {{nameOfPersonInefada2}}
+          </div>
+        </div>
+        <div class="qr-block">
+          <div class="qr-frame">
+            <img
+              class="qr-image"
+              src="{{Picture2.png}}"
+              alt="رمز التحقق من صحة الإفادة"
+            />
+          </div>
+        </div>
+
+        <div class="date">تحريراً في: {{date}}</div>
+      </div>
+    </div>
+  </body>
+</html>

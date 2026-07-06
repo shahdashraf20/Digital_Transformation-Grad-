@@ -1,0 +1,23 @@
+export const FormData = {
+  eventLanguage: "",
+  oneSupervisorOrTrainerForEvent: true,
+  eventType: "",
+  startDate: "",
+  endDate: "",
+  capacity: "",
+  registeredNumber: "",
+  supervisorId: "",
+  date: "",
+  place: "",
+  trainerId: "",
+  courseId: "",
+  startDateRes: "",
+  endDateRes: "",
+  startExamDate: "",
+  endExamDate: "",
+  eventName: "",
+  eventNameEn: "",
+  productId: "",
+  retry:false,
+  location:""
+};

@@ -1,0 +1,112 @@
+.tableContainer {
+    background: #fff;
+    border-radius: 15px;
+    padding: 20px 20px 28px;
+    box-shadow: 0 4px 20px rgba(0,0,0,.10);
+    overflow-x: auto;
+  }
+  
+  
+.pageTitle {
+    font-size: 26px;
+    margin: 10px 0 6px;
+    font-weight: 800;
+    color: #0a2a4d;
+    text-align: center;
+}
+
+.pageSubtitle {
+    font-size: 14px;
+    color: #8a95a3;
+    text-align: center;
+    margin: 0 0 16px;
+    font-weight: 400;
+}
+
+.fetchBtnWrapper {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 24px;
+}
+
+.filtersRow {
+    display: flex;
+    align-items: flex-end;
+    gap: 12px;
+}
+
+.filtersWrapper {
+    flex: 1;
+}
+
+.fetchBtn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    flex-shrink: 0;
+    height: 44px;
+    padding: 0 18px;
+    background: #0a2a4d;
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    font-family: "Cairo", system-ui, sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, opacity 0.2s;
+    white-space: nowrap;
+    box-shadow: 0 2px 6px rgba(0,0,0,.12);
+}
+
+.fetchBtn:hover:not(:disabled) {
+    background: #0d3566;
+}
+
+.fetchBtn:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+.fetchBtnSpinner {
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    border: 2px solid rgba(255, 255, 255, 0.35);
+    border-top-color: #fff;
+    border-radius: 50%;
+    animation: fetchSpin 0.7s linear infinite;
+    flex-shrink: 0;
+}
+
+@keyframes fetchSpin {
+    to { transform: rotate(360deg); }
+}
+  
+  .content {
+    flex: 1;
+    padding: 20px;
+    margin-top: 80px;
+    min-height: 81vh;
+    transition: margin-right .4s ease;
+    -webkit-transition: margin-right .4s ease;
+    -moz-transition: margin-right .4s ease;
+    -ms-transition: margin-right .4s ease;
+    -o-transition: margin-right .4s ease;
+  }
+  
+  @media(min-width:767px){
+    html[dir="rtl"] .tableContainer {
+      margin-right: 70px;
+    }
+    html[dir="ltr"] .tableContainer {
+      margin-left: 70px;
+    }
+  }
+  .fetchBtn:disabled {
+    background: #a0a0a0;
+    color: #f0f0f0;
+    cursor: not-allowed;
+    opacity: 0.7;
+  }

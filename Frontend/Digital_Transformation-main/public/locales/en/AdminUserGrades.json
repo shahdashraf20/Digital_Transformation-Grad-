@@ -1,0 +1,14 @@
+{
+    "pageTitle": "User Grades",
+    "table": {
+      "name": "Course Name",
+      "date": "Exam Date",
+      "status": "Status",
+      "grade": "Grade"
+    },
+    "status": {
+      "succeeded": "Passed",
+      "failed": "Failed",
+      "reserved":"Pending till performed exam"
+    }
+  }
